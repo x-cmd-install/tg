@@ -1,15 +1,14 @@
-- repo: openbsd
-  srcname: net/tg
-  binname: tg
-  visiblename: net/tg
-  version: 0.22.0
+- repo: nix_stable_24_11
+  srcname: tg
+  visiblename: tg
+  version: 0.19.0
   origversion: null
-  status: newest
-  summary: ncurses Telegram client
+  status: outdated
+  summary: Terminal client for telegram
   maintainers:
-    - ports@openbsd.org
-  categories:
-    - net
+    - sikmir@disroot.org
+  licenses:
+    - Unlicense
 - repo: aur
   srcname: tg
   binname: tg
@@ -45,17 +44,6 @@
     - sikmir@disroot.org
   licenses:
     - Unlicense
-- repo: nix_stable_24_11
-  srcname: tg
-  visiblename: tg
-  version: 0.19.0
-  origversion: null
-  status: outdated
-  summary: Terminal client for telegram
-  maintainers:
-    - sikmir@disroot.org
-  licenses:
-    - Unlicense
 - repo: nix_stable_25_05
   srcname: tg
   visiblename: tg
@@ -72,7 +60,7 @@
   visiblename: tg
   version: 0.22.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal client for telegram
   maintainers:
     - sikmir@disroot.org
@@ -83,7 +71,18 @@
   visiblename: tg
   version: 0.22.0
   origversion: null
-  status: newest
+  status: outdated
+  summary: Terminal client for telegram
+  maintainers:
+    - sikmir@disroot.org
+  licenses:
+    - Unlicense
+- repo: nix_stable_26_11
+  srcname: tg
+  visiblename: tg
+  version: 0.22.0
+  origversion: null
+  status: outdated
   summary: Terminal client for telegram
   maintainers:
     - sikmir@disroot.org
@@ -94,9 +93,21 @@
   visiblename: tg
   version: 0.22.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal client for telegram
   maintainers:
     - sikmir@disroot.org
   licenses:
     - Unlicense
+- repo: openbsd
+  srcname: net/tg
+  binname: tg
+  visiblename: net/tg
+  version: 0.30.0
+  origversion: null
+  status: newest
+  summary: ncurses Telegram client
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - net
