@@ -103,7 +103,7 @@
   srcname: net/tg
   binname: tg
   visiblename: net/tg
-  version: 0.30.0
+  version: 0.32.0
   origversion: null
   status: newest
   summary: ncurses Telegram client
