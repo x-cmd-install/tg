@@ -47,20 +47,12 @@ Total: **12,589** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 360d | 2026-01-04 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last720d | 2025-01-09 | 0 | 0 | 2 | 0 | 2 | 0 |
-
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/tg). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.22.0` | ⚠️ outdated |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 360d | 2026-01-05 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last720d | 2025-01-10 | 0 | 0 | 2 | 0 | 2 | 0 |
 
 ## Improve this data
 
@@ -71,4 +63,4 @@ Install metadata for tg lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:36:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:31:05Z._
